@@ -1798,3 +1798,34 @@ img {
     width: 6vw;
   }
 }
+
+
+/* Unity-client portfolio refresh */
+.hero-nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.hero-nav .ghost-link{min-height:38px;display:inline-flex;align-items:center}
+.hero-profile-button{margin-top:18px}
+.hire-hero,.resume-sheet,.lab-intro,.lab-grid{width:min(1120px,100%);margin:0 auto}
+.hire-hero{padding:clamp(28px,6vw,76px);border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(135deg,rgba(98,230,211,.09),rgba(158,123,255,.07)),rgba(15,18,27,.78)}
+.hire-hero h1,.resume-sheet h1,.lab-intro h1{margin:10px 0;font-size:clamp(36px,6vw,68px);line-height:1}
+.hire-hero p,.lab-intro p{max-width:760px;color:var(--muted);font-size:16px;line-height:1.8}
+.hire-actions,.quick-links,.skill-index{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hire-actions a,.quick-links a,.skill-index span{display:inline-flex;align-items:center;padding:10px 15px;border:1px solid var(--line);border-radius:999px;color:var(--text);background:rgba(255,255,255,.045);font-size:13px;font-weight:800}
+.hire-section{width:min(1120px,100%);margin:30px auto}
+.hire-section h2,.lab-section h2{font-size:24px}
+.hire-cards,.lab-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.hire-card,.lab-card{display:grid;align-content:start;gap:10px;padding:20px;border:1px solid var(--line);border-radius:var(--radius);background:rgba(255,255,255,.04)}
+.hire-card h3,.lab-card h3{margin:0;font-size:19px}
+.hire-card p,.lab-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+.hire-card a,.lab-card a{color:var(--cyan);font-weight:800}
+.resume-sheet{padding:clamp(24px,5vw,64px);border:1px solid var(--line);border-radius:var(--radius);background:rgba(15,18,27,.82)}
+.resume-sheet section{margin-top:26px}
+.resume-sheet h2{padding-bottom:8px;border-bottom:1px solid var(--line);font-size:20px}
+.resume-entry{margin:16px 0}
+.resume-entry h3{margin:0 0 6px;font-size:16px}
+.resume-entry p,.resume-entry li,.resume-sheet .muted{color:var(--muted);font-size:14px;line-height:1.7}
+.resume-entry ul{margin:8px 0;padding-left:20px}
+.resume-sheet a{color:var(--cyan)}
+.lab-intro{padding:36px 0 20px}
+.lab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lab-card small{color:var(--amber);font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:760px){.hire-cards,.lab-grid{grid-template-columns:1fr}.hero-nav{gap:7px}.hero-nav .ghost-link{font-size:12px;padding:8px 10px}.hire-hero{padding:24px}.resume-sheet{padding:20px}}
