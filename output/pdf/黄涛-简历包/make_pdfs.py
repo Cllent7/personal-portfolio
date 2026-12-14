@@ -44,7 +44,7 @@ def inline_markup(value):
 
 def styles():
     base = ParagraphStyle(
-        "Base", fontName="Resume", fontSize=10.6, leading=15.5,
+        "Base", fontName="Resume", fontSize=9.0, leading=11.5,
         textColor=TEXT, wordWrap="CJK",
     )
     return {
@@ -53,11 +53,11 @@ def styles():
             leading=32, textColor=NAVY, spaceAfter=5, keepWithNext=True,
         ),
         "focus": ParagraphStyle(
-            "Focus", parent=base, fontSize=12.2, leading=17,
+            "Focus", parent=base, fontSize=10.2, leading=12.5,
             textColor=NAVY, spaceAfter=3, keepWithNext=True,
         ),
         "contact": ParagraphStyle(
-            "Contact", parent=base, fontSize=9.6, leading=13.5,
+            "Contact", parent=base, fontSize=8.1, leading=10,
             textColor=MUTED, spaceAfter=8,
         ),
         "section": ParagraphStyle(
@@ -70,10 +70,10 @@ def styles():
             leading=15.3, spaceBefore=7, spaceAfter=1, keepWithNext=True,
         ),
         "detail": ParagraphStyle(
-            "Detail", parent=base, fontSize=9.8, leading=14.1,
+            "Detail", parent=base, fontSize=8.5, leading=10.5,
             textColor=MUTED, spaceAfter=1.5, keepWithNext=True,
         ),
-        "body": ParagraphStyle("Body", parent=base, spaceAfter=1.8),
+        "body": ParagraphStyle("Body", parent=base, fontSize=8.5, leading=10.5, spaceAfter=0.7),
         "bullet": ParagraphStyle(
             "Bullet", parent=base, leftIndent=13, bulletIndent=1,
             bulletFontName="Resume", bulletFontSize=8, spaceAfter=2.4,
