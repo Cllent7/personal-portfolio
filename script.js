@@ -383,7 +383,7 @@ const workGrid = document.querySelector("#workGrid");
 const workViewport = document.querySelector("#workViewport");
 const detailPanel = document.querySelector("#detailPanel");
 const transitionFlare = document.querySelector("#transitionFlare");
-const cardOrder = ["wanlv-lake", "plane-rush", "vr-room", "physics-illusion", "element-knight", "wisdom-strength", "justice-raid"];
+const cardOrder = ["element-knight", "plane-rush", "wanlv-lake", "vr-room", "physics-illusion", "wisdom-strength", "justice-raid"];
 let currentFilter = "all";
 
 function getProjectVideoSource(project) {
