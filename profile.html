@@ -1,24 +1,92 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>黄涛｜Unity 客户端开发工程师</title><meta name="description" content="黄涛的 Unity 客户端开发简历，Gameplay、Systems、Rendering。">
-<link rel="stylesheet" href="./styles.css"></head><body>
-<main class="app-shell"><a class="back-button" href="./index.html">返回作品集</a>
-<article class="resume-sheet">
-<p class="kicker">UNITY CLIENT DEVELOPER · GAMEPLAY / SYSTEMS / RENDERING</p>
-<h1>黄涛</h1><p class="muted">Unity 客户端开发工程师｜广州｜17819332325｜<a href="mailto:ddo0o@qq.com">ddo0o@qq.com</a></p>
-<p>作品集：<a href="https://portfolio.cllent.cn/">portfolio.cllent.cn</a> · GitHub：<a href="https://github.com/Cllent7">Cllent7</a></p>
-<section><h2>教育经历</h2><p><strong>广东邮电职业技术学院</strong>｜虚拟现实技术应用｜2024.09–2027.09（预计毕业）｜专业排名前 10%</p></section>
-<section><h2>实习经历</h2>
-<div class="resume-entry"><h3>广州棱镜科技有限公司｜Unity 开发实习生｜2026.09–至今</h3><ul><li>负责 Unity 虚拟仿真客户端功能开发及前后端联调，涉及场景交互与美术资源接入。</li><li>独立完成 URP 项目的 GI 烘焙、PBR 材质配置、ShaderGraph 材质制作及 Post-Processing 后期调优。</li></ul></div>
-<div class="resume-entry"><h3>金山西山居｜游戏开发实习生｜2026.06–2026.09</h3><ul><li>参与《剑网3重制版》商业版本迭代与维护，负责问题复现、业务逻辑追踪、源码排查及缺陷修复。</li><li>独立使用 RenderDoc、PIX 及内部工具定位 GPU 瓶颈；针对粒子渲染纹理带宽问题调整纹理格式，GPU 耗时降低约 2ms。</li></ul></div>
-<div class="resume-entry"><h3>广州隐蝉网络科技有限公司｜游戏开发实习生｜2025.12–2026.03</h3><p><strong>《一枪就搞定》｜主程序（4 人团队）</strong> · <a href="https://yinchan.cn/game1/index.html">网页试玩</a> · <a href="./plane-rush.html">项目案例</a></p><ul><li>使用 Cocos Creator 3.6.1 / TypeScript 开发跑酷射击、算术门、敌人与陷阱状态机，实现 6 种武器、自定义碰撞及关卡机制。</li><li>使用对象池、GPU Instancing 优化运行效率，完成资源压缩与分包；接入 uniSdk 广告及巨量引擎转化追踪，项目上线抖音、快手、微信小游戏。</li></ul></div>
-</section>
-<section><h2>核心项目</h2>
-<div class="resume-entry"><h3>万象回廊：元素｜Unity 客户端主程序｜2026.01–2026.11</h3><p>Unity 2D / C# / Edgar.Unity / A* / Steamworks.NET · 3 人独立开发团队 · <a href="https://store.steampowered.com/app/5074450/">Steam</a> · <a href="./element-knight.html">项目案例</a></p><ul><li>实现水、冰元素反应与异常状态叠加，开发随机增益及局内成长系统，使用 ScriptableObject 配置敌人、技能与掉落。</li><li>接入 Edgar.Unity 程序化地牢生成与 A* 寻路，采用 MVC + Facade、事件分发组织战斗模块。</li><li>实现 JSON 原子存档、Steam 云存档及客户端运行时长和版本信息上报；作品于 2026.11.02 正式发行。</li></ul></div>
-<div class="resume-entry"><h3>万绿湖绿色生态旅游虚拟仿真体验系统｜主程序 / 前后端联调｜2026.02–2026.06</h3><ul><li>使用 Unity WebGL 开发展馆漫游、场景传送及 Raycast 模型交互，参与 4 款科普互动游戏；联调 CMS，支持 11 个展区图文及视频在线更新。</li></ul></div>
-<div class="resume-entry"><h3>VR 心理疗愈｜主程序（3 人团队）｜2025.12–2026.02</h3><ul><li>适配 PICO VR，串联语音识别、模型对话与语音播报；使用 XAsset 调整异步加载，开发空间绘画与像素绘画交互。</li></ul></div>
-</section>
-<section><h2>专业技能</h2><p>Unity / C#、Gameplay 系统、状态机、ScriptableObject、事件分发、对象池；RenderDoc、PIX、URP、PBR、GI、ShaderGraph；Git、Unity WebGL、PICO VR、Steam、Cocos Creator / TypeScript。</p></section>
-<section><h2>荣誉奖项</h2><p>NCDA 省级一等奖｜CMIT 全国二等奖 / 三等奖｜广东省数字艺术设计赛项二等奖｜广东大学生 GameJam 优胜奖。</p></section>
-<div class="quick-links"><button class="print-resume" type="button" onclick="window.print()">打印 / 另存为 PDF</button><a href="./hire.html">招聘专用页</a><a href="./technical-lab.html">技术专题</a></div>
-</article></main></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>在线简历 · 黄涛｜Unity 客户端开发工程师</title>
+  <meta name="description" content="黄涛的教育背景、三段实习、独立团队项目、专业技能与奖项，支持下载和 A4 打印。">
+  <meta name="theme-color" content="#0b0e14">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="黄涛｜Unity 客户端开发工程师">
+  <meta property="og:title" content="在线简历 · 黄涛｜Unity 客户端开发工程师">
+  <meta property="og:description" content="黄涛的教育背景、三段实习、独立团队项目、专业技能与奖项，支持下载和 A4 打印。">
+  <meta property="og:image" content="https://portfolio.cllent.cn/assets/images/optimized/element-knight-cover-latest.webp">
+  <meta property="og:url" content="https://portfolio.cllent.cn/profile.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://portfolio.cllent.cn/profile.html">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./index.html" aria-label="Cllent 作品集首页">Cllent<span>.</span></a>
+      <nav aria-label="主导航">
+        <a href="./index.html#work">作品</a>
+        <a href="./technical-lab.html">技术专题</a>
+        <a href="./profile.html" aria-current="page">简历</a>
+        <a href="./hire.html">招聘速览</a>
+        <a class="nav-github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap resume">
+    <div class="actions resume-tools" id="print">
+      <a class="text-link" href="./output/pdf/黄涛-简历包/PDF/黄涛-01-Unity客户端.pdf" download="黄涛-Unity客户端开发工程师.pdf">下载简历 <span aria-hidden="true">↓</span></a>
+      <button class="button" type="button" data-print hidden>打印 / 另存为 PDF</button>
+    </div>
+    <div class="sheet">
+      <header>
+        <h1>黄涛 <span>Unity 客户端开发工程师</span></h1>
+        <p><strong>求职方向｜Unity 客户端开发（C# / Gameplay / Systems）</strong></p>
+        <address>广州 · <a href="tel:+8617819332325">17819332325</a> · <a href="mailto:ddo0o@qq.com">ddo0o@qq.com</a> · <a href="./index.html">portfolio.cllent.cn</a> · <a href="https://github.com/Cllent7">github.com/Cllent7</a></address>
+      </header>
+      <section><h2>教育经历</h2><p><strong>广东邮电职业技术学院</strong>｜虚拟现实技术应用｜2024.09–2027.09（预计毕业）｜专业排名前 10%</p>
+<p>主修 C#、Unity 进阶开发、VR/AR 项目开发、3D 动画与特效。</p></section>
+<section><h2>实习经历</h2><article>
+        <header><h3>广州棱镜科技有限公司 <span>Unity 开发实习生</span></h3><span>2026.09–至今</span></header>
+        <ul><li>负责 Unity 虚拟仿真项目客户端开发及前后端联调，完成场景交互与美术资源接入。</li><li><strong>独立完成 URP 项目 GI 烘焙、PBR 材质配置及 Post-Processing 调优</strong>，使用 ShaderGraph 制作场景与特效材质。</li></ul>
+      </article>
+<article>
+        <header><h3>金山西山居 <span>游戏开发实习生</span></h3><span>2026.06–2026.09</span></header>
+        <ul><li>参与《剑网3重制版》商业版本迭代与维护，负责问题复现、业务逻辑追踪、源码排查及缺陷修复。</li><li><strong>独立使用 RenderDoc、PIX 及内部工具定位 GPU 瓶颈</strong>，分析粒子纹理带宽开销并调整纹理格式，<strong>GPU 耗时降低约 2ms</strong>。</li></ul>
+      </article>
+<article>
+        <header><h3>广州隐蝉网络科技有限公司 <span>游戏开发实习生</span></h3><span>2025.12–2026.03</span></header>
+        <p><strong>《一枪就搞定》主程序（4 人团队）</strong>｜<a href="https://yinchan.cn/game1/index.html">网页试玩</a> · <a href="./plane-rush.html">项目案例</a></p>
+<ul><li>用 Cocos Creator 3.6.1 / TypeScript 开发跑酷射击、算术门、敌人与陷阱状态机，实现 6 种武器、自定义碰撞及关卡机制。</li><li>使用对象池与 GPU Instancing 优化运行效率，压缩资源并分包，满足 <strong>20MB 包体要求</strong>。</li><li>接入 uniSdk 激励视频、插屏广告和巨量引擎转化追踪，交付抖音、快手、微信小游戏版本。</li></ul>
+      </article></section>
+<section><h2>核心项目经历</h2><article>
+        <header><h3>万象回廊：元素 <span>Unity 客户端主程序</span></h3><span>2026.01–2026.11</span></header>
+        <p><strong>3 人独立开发团队</strong>｜Unity 2D / C# / Edgar.Unity / A* / Steamworks.NET｜<a href="https://store.steampowered.com/app/5074450/">Steam 商店</a> · <a href="./element-knight.html">项目案例</a></p>
+<ul><li>实现水、冰元素反应、异常状态叠加、随机增益与局内成长，使用 ScriptableObject 配置敌人、技能及掉落。</li><li>使用 Edgar.Unity 生成程序化地牢，结合 A* 实现寻路，通过 MVC + Facade 与事件分发组织战斗系统。</li><li>实现 JSON 原子存档、Steam 云存档及 Unity Input System 输入管理，开发运行时长与版本信息上报模块。</li><li>团队作品于 <strong>2026.11.02 正式上线 Steam</strong>。</li></ul>
+      </article>
+<article>
+        <header><h3>万绿湖绿色生态旅游虚拟仿真体验系统 <span>主程序 / 前后端联调</span></h3><span>2026.02–2026.06</span></header>
+        <p><strong>校企合作 · 10 人团队</strong>｜<a href="./wanlv-lake.html">项目案例</a></p>
+<ul><li>使用 Unity WebGL 开发展馆漫游、场景传送及 Raycast 模型交互，参与 4 款科普互动游戏开发。</li><li>联调合作团队的内容管理系统（CMS），实现 11 个展区图文与视频在线更新。</li></ul>
+      </article>
+<article>
+        <header><h3>VR 心理疗愈 <span>主程序（3 人团队）</span></h3><span>2025.12–2026.02</span></header>
+        <p><strong>Unity / PICO VR / XAsset</strong>｜<a href="./vr-room.html">项目案例</a></p>
+<ul><li>适配 PICO VR，整合语音识别、模型对话与语音播报，使用 XAsset 异步加载资源，实现空间绘画与像素绘画交互。</li></ul>
+      </article></section>
+<section><h2>专业技能</h2><p><strong>Unity / C#</strong>　熟悉生命周期、组件化和面向对象设计，实践过 Gameplay、状态机、ScriptableObject、事件分发与对象池。</p>
+<p><strong>性能与图形</strong>　熟悉 RenderDoc、PIX，实践过 GPU 分析、GPU Instancing、纹理压缩、URP、PBR、GI 和 ShaderGraph。</p>
+<p><strong>工程与平台</strong>　Git 协作，具备 Unity WebGL、PICO VR、Steam、抖音 / 快手 / 微信小游戏开发及交付经验。</p>
+<p><strong>扩展技术</strong>　TypeScript、Cocos Creator、Go、Node.js、React、PostgreSQL 项目实践。</p></section>
+<section><h2>荣誉奖项</h2><p>2026 NCDA 省级一等奖｜CMIT 全国二等奖 / 三等奖｜广东省数字艺术设计赛项二等奖｜广东大学生 GameJam 优胜奖</p></section>
+    </div>
+  </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <small>黄涛｜Unity 客户端开发工程师</small>
+      <nav aria-label="页尾导航"><a href="./index.html#about">联系我</a><a class="github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </footer>
+</body>
+</html>

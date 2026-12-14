@@ -7,3 +7,6 @@ public-qr.png
 public-qr.html
 .DS_Store
 Thumbs.db
+
+/dist/
+/.scratch/

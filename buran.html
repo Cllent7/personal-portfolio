@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>本然 BURAN · 黄涛｜Unity 客户端开发工程师</title>
+  <meta name="description" content="本然 BURAN 是一款手机优先的训练与饮食记录工具。用户可以从 Web 和微信小程序记录日常，用周报回顾进度，也可以加入小队或向 AI 搭子描述一条记录。">
+  <meta name="theme-color" content="#0b0e14">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="黄涛｜Unity 客户端开发工程师">
+  <meta property="og:title" content="本然 BURAN · 黄涛｜Unity 客户端开发工程师">
+  <meta property="og:description" content="本然 BURAN 是一款手机优先的训练与饮食记录工具。用户可以从 Web 和微信小程序记录日常，用周报回顾进度，也可以加入小队或向 AI 搭子描述一条记录。">
+  <meta property="og:image" content="https://portfolio.cllent.cn/assets/images/optimized/buran-wechat.webp">
+  <meta property="og:url" content="https://portfolio.cllent.cn/buran.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://portfolio.cllent.cn/buran.html">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./index.html" aria-label="Cllent 作品集首页">Cllent<span>.</span></a>
+      <nav aria-label="主导航">
+        <a href="./index.html#work">作品</a>
+        <a href="./technical-lab.html">技术专题</a>
+        <a href="./profile.html">简历</a>
+        <a href="./hire.html">招聘速览</a>
+        <a class="nav-github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap case">
+    <nav class="crumb" aria-label="面包屑"><a class="text-link" href="./index.html#work">← 返回作品集</a></nav>
+    <header class="case-heading">
+      <div>
+        <div class="feature-meta">Web · 微信小程序<span class="release">Web 与小程序已上线</span></div>
+        <h1>本然 BURAN</h1>
+        <p class="sub">本然 BURAN 是一款手机优先的训练与饮食记录工具。用户可以从 Web 和微信小程序记录日常，用周报回顾进度，也可以加入小队或向 AI 搭子描述一条记录。</p>
+      </div>
+      <div class="actions"><a class="button" href="https://cllent.cn/" target="_blank" rel="noopener noreferrer">打开本然 <span aria-hidden="true">↗</span></a>
+<a class="text-link" href="https://benran-ops.cllent.cn/" target="_blank" rel="noopener noreferrer">运营看板（需登录） <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <dl class="case-facts"><div><dt>技术栈</dt><dd>React / TypeScript / Dexie / Taro / Node.js / PostgreSQL</dd></div></dl>
+    <section class="result">
+      <h2>项目最终效果</h2>
+      <figure class="case-media case-media--portrait">
+        <img src="./assets/images/optimized/buran-wechat.webp" alt="微信小程序 · 今日记录" fetchpriority="high">
+<img src="./assets/images/optimized/buran-web.webp" alt="Web · 首页与 AI 搭子" loading="lazy" decoding="async">
+<img src="./assets/images/optimized/buran-weekly.webp" alt="本然 · 七日回顾海报" loading="lazy" decoding="async">
+
+      </figure>
+
+    </section>
+    <div class="case-content">
+      <section><h2>个人负责模块</h2><p>负责 Web 和微信小程序的功能落地、共享业务逻辑、服务端 API、数据同步与运营看板，也负责产品发布和后续维护。</p></section>
+      <section><h2>核心系统实现</h2><ul class="decisions">
+        <li><h3>双端共享业务规则</h3><p>Web 使用 React 与 Dexie，微信小程序使用 Taro 与本地存储。记录结构、校验和同步逻辑集中到共享包，平台存储由各端适配。</p></li>
+<li><h3>从本地记录到账号同步</h3><p>采用本地优先策略。账号登录后，可将记录与 PostgreSQL 服务端同步，支持跨设备继续记录和回顾。</p></li>
+<li><h3>把 AI 对话接入记录流程</h3><p>DeepSeek 接入放在服务端。训练或饮食字段先做结构校验，再进入确认或保存流程。</p></li>
+<li><h3>为发布和维护提供可见性</h3><p>上线 Web 和微信小程序，制作七日回顾海报，并通过运营看板汇总设备、注册趋势、AI 对话及同步数据。</p></li>
+      </ul></section>
+
+      <section><h2>项目成果与发布平台</h2><p>Web 版可通过 cllent.cn 直接打开，微信小程序在微信中搜索「本然」。项目也有 Android 本地安装构建。</p>
+        <div class="actions"><a class="button" href="https://cllent.cn/" target="_blank" rel="noopener noreferrer">打开本然 <span aria-hidden="true">↗</span></a>
+<a class="text-link" href="https://benran-ops.cllent.cn/" target="_blank" rel="noopener noreferrer">运营看板（需登录） <span aria-hidden="true">↗</span></a></div>
+      </section>
+    </div>
+    <section class="gallery" id="gallery">
+      <h2>项目截图</h2>
+      <div class="gallery-grid"><a href="./assets/images/optimized/buran-wechat.webp"><img src="./assets/images/optimized/buran-wechat.webp" alt="微信小程序 · 今日记录" loading="lazy" decoding="async"><span>微信小程序 · 今日记录</span></a>
+<a href="./assets/images/optimized/buran-web.webp"><img src="./assets/images/optimized/buran-web.webp" alt="Web · 首页与 AI 搭子" loading="lazy" decoding="async"><span>Web · 首页与 AI 搭子</span></a>
+<a href="./assets/images/optimized/buran-weekly.webp"><img src="./assets/images/optimized/buran-weekly.webp" alt="本然 · 七日回顾海报" loading="lazy" decoding="async"><span>本然 · 七日回顾海报</span></a></div>
+      <dialog class="gallery-dialog" aria-label="大图预览">
+        <form method="dialog"><button type="submit">关闭大图</button></form>
+      </dialog>
+    </section>
+    <div class="actions case-end"><a class="text-link" href="./index.html#work">← 返回全部作品</a><a class="text-link" href="./profile.html">在线简历 <span aria-hidden="true">→</span></a></div>
+  </article>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <small>黄涛｜Unity 客户端开发工程师</small>
+      <nav aria-label="页尾导航"><a href="./index.html#about">联系我</a><a class="github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </footer>
+</body>
+</html>

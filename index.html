@@ -1,92 +1,171 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>黄涛｜Unity 客户端开发工程师 · Portfolio</title>
-    <meta
-      name="description"
-      content="黄涛的 Unity 客户端开发作品集，聚焦 Unity / C# Gameplay、Systems、Rendering，展示 Steam 游戏发行、商业项目交付与 GPU 性能优化实践。"
-    />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <canvas class="sand-canvas" id="sandCanvas" aria-hidden="true"></canvas>
-    <div class="scene-noise" aria-hidden="true"></div>
-    <div class="light-field" aria-hidden="true"></div>
-    <div class="transition-flare" id="transitionFlare" aria-hidden="true"></div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>黄涛｜Unity 客户端开发工程师｜Gameplay · Systems · Rendering</title>
+  <meta name="description" content="专注 Unity / C# 游戏玩法、系统开发与客户端工程实践，具备 Steam 游戏发行、商业项目交付及 GPU 性能分析经验，持续深入实时渲染与图形优化。">
+  <meta name="theme-color" content="#0b0e14">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="黄涛｜Unity 客户端开发工程师">
+  <meta property="og:title" content="黄涛｜Unity 客户端开发工程师｜Gameplay · Systems · Rendering">
+  <meta property="og:description" content="专注 Unity / C# 游戏玩法、系统开发与客户端工程实践，具备 Steam 游戏发行、商业项目交付及 GPU 性能分析经验，持续深入实时渲染与图形优化。">
+  <meta property="og:image" content="https://portfolio.cllent.cn/assets/images/optimized/element-knight-cover-latest.webp">
+  <meta property="og:url" content="https://portfolio.cllent.cn/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://portfolio.cllent.cn/">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./index.html" aria-label="Cllent 作品集首页">Cllent<span>.</span></a>
+      <nav aria-label="主导航">
+        <a href="./index.html#work">作品</a>
+        <a href="./technical-lab.html">技术专题</a>
+        <a href="./profile.html">简历</a>
+        <a href="./hire.html">招聘速览</a>
+        <a class="nav-github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
 
-    <main class="app-shell" id="app">
-      <section class="home-view view is-active" id="homeView" aria-label="作品集首页">
-        <header class="hero-bar">
-          <nav class="hero-nav" aria-label="主导航"><a class="ghost-link" href="./hire.html">招聘入口</a><a class="ghost-link" href="./profile.html">个人简历</a><a class="ghost-link" href="./technical-lab.html">技术专题</a><a class="ghost-link" href="https://github.com/Cllent7" target="_blank" rel="noreferrer">GitHub</a></nav>
-        </header>
-
-        <div class="home-title">
-          <p>UNITY CLIENT DEVELOPER / GAMEPLAY · SYSTEMS · RENDERING</p>
-          <h1>cllent 的作品集</h1>
-          <button class="name-button hero-profile-button" id="openProfile" type="button" aria-label="打开个人介绍">
-            <span>打开个人介绍</span>
-            <small>Unity Developer / cllent</small>
-          </button>
-          <span>专注 Unity / C# 游戏玩法、系统开发与客户端工程实践，具备 Steam 游戏发行、商业项目交付及 GPU 性能分析经验；持续深入实时渲染与图形优化。</span>
+  <section class="intro" aria-labelledby="intro-title">
+    <div class="hero-art"><img src="./assets/images/optimized/element-knight-cover-2064.webp" alt="《万象回廊：元素》冰晶地牢入口" fetchpriority="high"></div>
+    <div class="wrap intro-inner">
+      <div class="intro-content">
+        <h1 id="intro-title">黄涛<span class="developer"> / Unity Developer</span></h1>
+        <p class="position">Unity 客户端开发工程师</p>
+        <p class="specialties">Gameplay · Systems · Rendering</p>
+        <p class="intro-copy">专注 Unity / C# 游戏玩法、系统开发与客户端工程实践，具备 Steam 游戏发行、商业项目交付及 GPU 性能分析经验，持续深入实时渲染与图形优化。</p>
+        <div class="actions hero-actions">
+          <a class="button" href="#work">查看代表项目 ↓</a>
+          <a class="text-link" href="./profile.html">在线简历 <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="./output/pdf/黄涛-简历包/PDF/黄涛-01-Unity客户端.pdf" download="黄涛-Unity客户端开发工程师.pdf">下载简历 <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#about">联系我</a>
         </div>
+      </div>
+      <a class="hero-credit" href="./element-knight.html">《万象回廊：元素》封面 ↗</a>
+    </div>
+  </section>
+  <div class="wrap">
+    <section class="work" id="work">
+      <div class="section-title"><h2>代表项目</h2></div>
+      <div class="featured-grid">
+    <article class="feature">
+    <a class="feature-art" href="./element-knight.html">
 
-        <section class="home-showcase" aria-label="精选作品概览">
-          <article class="feature-case" id="featuredProject"></article>
-          <div class="showcase-rail" id="showcaseRail"></div>
-        </section>
-
-        <nav class="category-switch" id="categorySwitch" aria-label="项目分类筛选">
-          <button class="is-active" type="button" data-filter="all">全部项目</button>
-          <button type="button" data-filter="commercial">商业项目</button>
-          <button type="button" data-filter="personal">个人作品</button>
-        </nav>
-
-        <section class="mobile-project-feed" id="mobileProjectFeed" aria-label="手机端项目列表"></section>
-
-        <section class="work-viewport" id="workViewport" aria-label="项目列表">
-          <button class="carousel-arrow carousel-arrow-left" id="carouselLeft" type="button" aria-label="上一个项目">◂</button>
-          <div class="work-track" id="workGrid"></div>
-          <button class="carousel-arrow carousel-arrow-right" id="carouselRight" type="button" aria-label="下一个项目">▸</button>
-        </section>
-      </section>
-
-      <section class="detail-view view" id="detailView" aria-label="项目详情">
-        <button class="back-button" id="backToHome" type="button">返回作品集</button>
-        <article class="detail-panel" id="detailPanel"></article>
-      </section>
-
-      <section class="profile-view view" id="profileView" aria-label="个人介绍">
-        <button class="back-button" id="backFromProfile" type="button">返回作品集</button>
-        <article class="profile-panel">
-          <div class="profile-photo-slot">
-            <span>个人照片</span>
-            <small>后续替换为你的头像、半身照或工作照</small>
-          </div>
-          <div class="profile-copy">
-            <p class="kicker">About cllent</p>
-            <h2>Unity 开发工程师，关注玩法、交互和工程落地。</h2>
-            <p>
-              我擅长把策划目标拆成可维护的系统：玩法机制、VR 空间交互、AI 语音闭环、教育仿真、UI 框架与性能优化。作品覆盖个人独立开发、毕业设计、VR 项目、教育软件和 GameJam 团队协作。
-            </p>
-            <div class="profile-tags">
-              <span>Unity</span>
-              <span>C#</span>
-              <span>Gameplay</span>
-              <span>VR</span>
-              <span>AI Interaction</span>
-              <span>Performance</span>
-            </div>
-            <div class="profile-links">
-              <a href="mailto:ddo0o@qq.com">ddo0o@qq.com</a>
-              <a href="https://github.com/cllent" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
-      </section>
-    </main>
-
-    <script src="./script.js"></script>
-  </body>
+      <img src="./assets/images/optimized/element-knight-gallery-01.webp" alt="地牢内的冰元素范围攻击" fetchpriority="high">
+      <div class="feature-heading">
+        <div class="feature-meta">Unity 2D · Roguelike<span class="release">Steam 正式发行</span></div>
+        <h3>万象回廊：元素</h3>
+      </div>
+    </a>
+    <div class="feature-body">
+      <p class="byline">Unity 客户端主程序 · 3 人独立开发团队</p>
+      <p>从水、冰元素反应到程序化地牢，负责战斗系统、局内成长、寻路和存档。2026.11.02 正式上线 Steam。</p>
+      <div class="actions">
+        <a class="button" href="./element-knight.html">项目详情 →</a>
+        <a class="text-link" href="https://store.steampowered.com/app/5074450/" target="_blank" rel="noopener noreferrer">Steam 商店 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </article>
+<article class="feature">
+    <a class="feature-art feature-art--portrait" href="./plane-rush.html">
+      <img src="./assets/images/optimized/plane-rush-gallery-02.webp" alt="队伍推进与路线选择" fetchpriority="high">
+      <img src="./assets/images/optimized/plane-rush-gallery-03.webp" alt="算术门与前方敌人" fetchpriority="high">
+      <div class="feature-heading">
+        <div class="feature-meta">Cocos Creator · 跑酷射击<span class="release">三平台上线</span></div>
+        <h3>一枪就搞定</h3>
+      </div>
+    </a>
+    <div class="feature-body">
+      <p class="byline">主程序 · 4 人团队</p>
+      <p>开发跑酷射击、算术门与状态机，完成渲染优化、资源分包和广告接入。已上线抖音、快手及微信小游戏。</p>
+      <div class="actions">
+        <a class="button" href="./plane-rush.html">项目详情 →</a>
+        <a class="text-link" href="https://yinchan.cn/game1/index.html" target="_blank" rel="noopener noreferrer">网页试玩 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </article>
+    <article class="feature">
+      <a class="feature-art material" href="./technical-lab.html#lighting">
+        <img src="./assets/images/optimized/material-study.webp" alt="三种不同表面反射效果的材质球示意图" fetchpriority="high">
+        <div class="feature-heading">
+          <div class="feature-meta">Unity URP · Lighting<span class="release">技术专题</span></div>
+          <h3>棱镜 Unity Rendering 实践</h3>
+        </div>
+      </a>
+      <div class="feature-body">
+        <p class="byline">Unity 开发实习生 · 广州棱镜科技有限公司</p>
+        <p>独立完成 URP 项目的 GI 烘焙、PBR 材质配置与 Post-Processing 调优，使用 ShaderGraph 制作场景与特效材质。</p>
+        <div class="actions">
+          <a class="button" href="./technical-lab.html#lighting">光照实践 →</a>
+          <a class="text-link" href="./technical-lab.html#gpu">GPU 优化</a>
+        </div>
+      </div>
+    </article>
+  </div>
+      <div class="project-grid extended"><a class="project" href="./wanlv-lake.html">
+    <img src="./assets/images/optimized/wanlv-lake-cover.webp" alt="万绿湖虚拟仿真" loading="lazy" decoding="async">
+    <div><h3><span class="arrow" aria-hidden="true">→</span>万绿湖虚拟仿真</h3>
+    <p>开发 WebGL 漫游与模型交互，联调 CMS，支持 11 个展区的图文与视频在线更新。</p></div>
+  </a>
+<a class="project" href="./vr-room.html">
+    <img src="./assets/images/optimized/vr-room-cover.webp" alt="VR 心理疗愈项目画面" loading="lazy" decoding="async">
+    <div><h3><span class="arrow" aria-hidden="true">→</span>VR 心理疗愈</h3>
+    <p>在 PICO VR 中串联语音识别、模型对话与语音播报，开发空间绘画和像素绘画。</p></div>
+  </a></div>
+    </section>
+    <section class="more">
+      <div class="section-title"><h2>其他项目</h2></div>
+      <div class="project-grid">
+        <a class="project" href="./buran.html">
+    <img src="./assets/images/optimized/buran-wechat.webp" alt="本然 BURAN项目画面" loading="lazy" decoding="async">
+    <div><h3><span class="arrow" aria-hidden="true">→</span>本然 BURAN</h3>
+    <p>跨端记录训练、饮食和身体数据，支持 AI 搭子、七日回顾与小队协作。</p></div>
+  </a>
+<a class="project" href="./physics-illusion.html">
+    <img src="./assets/images/optimized/physics-illusion-cover-latest.webp" alt="物理幻境之旅项目画面" loading="lazy" decoding="async">
+    <div><h3><span class="arrow" aria-hidden="true">→</span>物理幻境之旅</h3>
+    <p>用可操作的三维实验呈现浮力、热学、自由落体和摩擦力。</p></div>
+  </a>
+<a class="project" href="./wisdom-strength.html">
+    <img src="./assets/images/optimized/wisdom-strength-cover.webp" alt="预制力逃项目画面" loading="lazy" decoding="async">
+    <div><h3><span class="arrow" aria-hidden="true">→</span>预制力逃</h3>
+    <p>72 小时 GameJam 双人解谜，围绕非对称能力设计关卡机关。</p></div>
+  </a>
+<a class="project" href="./justice-raid.html">
+    <img src="./assets/images/optimized/justice-raid-cover-latest.webp" alt="废弃工厂的正义突袭项目画面" loading="lazy" decoding="async">
+    <div><h3><span class="arrow" aria-hidden="true">→</span>废弃工厂的正义突袭</h3>
+    <p>独立开发的第一人称生存游戏，使用状态机控制敌人行为，以对象池管理战斗资源。</p></div>
+  </a>
+        <a class="project" href="https://github.com/Cllent7/Cllent_Completed_projects" target="_blank" rel="noopener noreferrer">
+          <img src="./assets/images/optimized/playable-builds-cover.webp" alt="项目构建合集封面" loading="lazy" decoding="async">
+          <div><h3><span class="arrow" aria-hidden="true">↗</span>试玩构建合集</h3><p>查看可下载的项目版本与体验说明。</p></div>
+        </a>
+      </div>
+    </section>
+  </div>
+  <section class="about" id="about">
+    <div class="wrap">
+      <div><h2>联系我</h2><p>黄涛 · 广州 · Unity 客户端开发工程师</p></div>
+      <div><address class="contacts">
+    <a href="tel:+8617819332325">17819332325</a>
+    <a href="mailto:ddo0o@qq.com">ddo0o@qq.com</a>
+  </address><div class="actions"><a class="text-link" href="./profile.html">在线简历 <span aria-hidden="true">→</span></a><a class="text-link" href="./output/pdf/黄涛-简历包/PDF/黄涛-01-Unity客户端.pdf" download="黄涛-Unity客户端开发工程师.pdf">下载简历 <span aria-hidden="true">↓</span></a><a class="text-link" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div></div>
+    </div>
+  </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <small>黄涛｜Unity 客户端开发工程师</small>
+      <nav aria-label="页尾导航"><a href="./index.html#about">联系我</a><a class="github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </footer>
+</body>
 </html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>万象回廊：元素 · 黄涛｜Unity 客户端开发工程师</title>
+  <meta name="description" content="在随机生成的地牢中切换水箭与冰箭，利用湿润、冻结与易伤控制战斗节奏。每局通过随机增益选择不同的成长路线。">
+  <meta name="theme-color" content="#0b0e14">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="黄涛｜Unity 客户端开发工程师">
+  <meta property="og:title" content="万象回廊：元素 · 黄涛｜Unity 客户端开发工程师">
+  <meta property="og:description" content="在随机生成的地牢中切换水箭与冰箭，利用湿润、冻结与易伤控制战斗节奏。每局通过随机增益选择不同的成长路线。">
+  <meta property="og:image" content="https://portfolio.cllent.cn/assets/images/optimized/element-knight-cover-latest.webp">
+  <meta property="og:url" content="https://portfolio.cllent.cn/element-knight.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://portfolio.cllent.cn/element-knight.html">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./index.html" aria-label="Cllent 作品集首页">Cllent<span>.</span></a>
+      <nav aria-label="主导航">
+        <a href="./index.html#work">作品</a>
+        <a href="./technical-lab.html">技术专题</a>
+        <a href="./profile.html">简历</a>
+        <a href="./hire.html">招聘速览</a>
+        <a class="nav-github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap case">
+    <nav class="crumb" aria-label="面包屑"><a class="text-link" href="./index.html#work">← 返回作品集</a></nav>
+    <header class="case-heading">
+      <div>
+        <div class="feature-meta">Unity 2D · Roguelike<span class="release">Steam 正式发行</span></div>
+        <h1>万象回廊：元素</h1>
+        <p class="sub">在随机生成的地牢中切换水箭与冰箭，利用湿润、冻结与易伤控制战斗节奏。每局通过随机增益选择不同的成长路线。</p>
+      </div>
+      <div class="actions"><a class="button" href="https://store.steampowered.com/app/5074450/" target="_blank" rel="noopener noreferrer">Steam 商店 <span aria-hidden="true">↗</span></a>
+<a class="text-link" href="https://github.com/Cllent7/Cllent_Completed_projects" target="_blank" rel="noopener noreferrer">试玩构建合集 <span aria-hidden="true">↗</span></a>
+<a class="text-link" href="https://wanxiang-ops.cllent.cn/" target="_blank" rel="noopener noreferrer">运营看板（需登录） <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <dl class="case-facts"><div><dt>团队规模</dt><dd>3 人独立开发团队</dd></div>
+<div><dt>开发周期</dt><dd>2026.01–2026.11</dd></div>
+<div><dt>个人角色</dt><dd>Unity 客户端主程序</dd></div>
+<div><dt>技术栈</dt><dd>Unity 2D / C# / ScriptableObject / Edgar.Unity / A* / Steamworks.NET</dd></div></dl>
+    <section class="result">
+      <h2>项目最终效果</h2>
+      <figure class="case-media">
+        <img src="./assets/images/optimized/element-knight-gallery-01.webp" alt="地牢内的冰元素范围攻击" fetchpriority="high">
+        <figcaption>水箭附着湿润，冰箭触发冻结。技能、掉落与随机增益共同改变每一局的战斗方式。</figcaption>
+      </figure>
+      <div class="clip">
+    <a class="clip-trigger" href="https://cllent-personal-portfolic.oss-cn-beijing.aliyuncs.com/Video/element-knight.mp4" data-poster="./assets/images/optimized/element-knight-gallery-01.webp" data-codec="H.264" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> 播放实机视频</a>
+  </div>
+    </section>
+    <div class="case-content">
+      <section><h2>个人负责模块</h2><p>在 3 人独立开发团队担任 Unity 客户端主程序，负责元素战斗、随机增益、地牢生成与寻路、输入、存档和 Steam 集成，开发客户端运行时长与版本信息上报模块。</p></section>
+      <section><h2>核心系统实现</h2><ul class="decisions">
+        <li><h3>元素反应与局内成长</h3><p>将水、冰命中产生的异常状态叠加到目标上。水箭先附着湿润，再用冰箭触发冻结与易伤。随机增益可以强化元素效果、属性或续航。</p></li>
+<li><h3>战斗架构与配置</h3><p>以 MVC + Facade 组织战斗模块，用事件分发传递状态变化。敌人、技能和掉落分别由 ScriptableObject 配置。Unity Input System 统一管理输入。</p></li>
+<li><h3>程序化地牢与 A* 寻路</h3><p>用 Edgar.Unity 生成房间和走廊，组合普通房、精英房、宝箱房与 Boss 房。在生成的布局上用 A* 计算路径，进入战斗房后锁门，清敌后开放路线。</p></li>
+<li><h3>本地存档与 Steam 集成</h3><p>采用 JSON 原子写入保存本地进度，降低写入中断损坏原存档的风险。通过 Steamworks.NET 接入 Steam 云存档。</p></li>
+      </ul></section>
+      <section><h2>技术难点与解决方案</h2><p>随机地牢让房间位置和路线每局都发生变化。将房间的战斗规则与空间布局分开，房间类型决定何时开门，A* 负责在当前地图中寻找可行路径。</p></section>
+      <section><h2>项目成果与发布平台</h2><p>3 人独立开发团队作品，于 2026.11.02 正式上线 Steam，支持 Steam 云存档。</p>
+        <div class="actions"><a class="button" href="https://store.steampowered.com/app/5074450/" target="_blank" rel="noopener noreferrer">Steam 商店 <span aria-hidden="true">↗</span></a>
+<a class="text-link" href="https://github.com/Cllent7/Cllent_Completed_projects" target="_blank" rel="noopener noreferrer">试玩构建合集 <span aria-hidden="true">↗</span></a>
+<a class="text-link" href="https://wanxiang-ops.cllent.cn/" target="_blank" rel="noopener noreferrer">运营看板（需登录） <span aria-hidden="true">↗</span></a></div>
+      </section>
+    </div>
+    <section class="gallery" id="gallery">
+      <h2>项目截图</h2>
+      <div class="gallery-grid"><a href="./assets/images/optimized/element-knight-gallery-01.webp"><img src="./assets/images/optimized/element-knight-gallery-01.webp" alt="地牢内的冰元素范围攻击" loading="lazy" decoding="async"><span>地牢内的冰元素范围攻击</span></a>
+<a href="./assets/images/optimized/element-knight-gallery-02.webp"><img src="./assets/images/optimized/element-knight-gallery-02.webp" alt="战斗中的冻结效果与伤害反馈" loading="lazy" decoding="async"><span>战斗中的冻结效果与伤害反馈</span></a>
+<a href="./assets/images/optimized/element-knight-gallery-03.webp"><img src="./assets/images/optimized/element-knight-gallery-03.webp" alt="敌人介绍界面" loading="lazy" decoding="async"><span>敌人介绍界面</span></a>
+<a href="./assets/images/optimized/element-knight-gallery-04.webp"><img src="./assets/images/optimized/element-knight-gallery-04.webp" alt="局内升级选项" loading="lazy" decoding="async"><span>局内升级选项</span></a>
+<a href="./assets/images/optimized/element-knight-gallery-05.webp"><img src="./assets/images/optimized/element-knight-gallery-05.webp" alt="游戏主菜单" loading="lazy" decoding="async"><span>游戏主菜单</span></a>
+<a href="./assets/images/optimized/element-knight-gallery-06.webp"><img src="./assets/images/optimized/element-knight-gallery-06.webp" alt="设置菜单" loading="lazy" decoding="async"><span>设置菜单</span></a>
+<a href="./assets/images/optimized/element-knight-gallery-07.webp"><img src="./assets/images/optimized/element-knight-gallery-07.webp" alt="角色与道具界面" loading="lazy" decoding="async"><span>角色与道具界面</span></a>
+<a href="./assets/images/optimized/element-knight-gallery-08.webp"><img src="./assets/images/optimized/element-knight-gallery-08.webp" alt="冰元素攻击" loading="lazy" decoding="async"><span>冰元素攻击</span></a>
+<a href="./assets/images/optimized/element-knight-gallery-09.webp"><img src="./assets/images/optimized/element-knight-gallery-09.webp" alt="技能说明与切换" loading="lazy" decoding="async"><span>技能说明与切换</span></a>
+<a href="./assets/images/optimized/element-knight-gallery-10.webp"><img src="./assets/images/optimized/element-knight-gallery-10.webp" alt="地牢房间内的元素战斗" loading="lazy" decoding="async"><span>地牢房间内的元素战斗</span></a>
+<a href="./assets/images/optimized/element-knight-gallery-11.webp"><img src="./assets/images/optimized/element-knight-gallery-11.webp" alt="角色属性面板" loading="lazy" decoding="async"><span>角色属性面板</span></a>
+<a href="./assets/images/optimized/element-knight-gallery-12.webp"><img src="./assets/images/optimized/element-knight-gallery-12.webp" alt="随机增益三选一" loading="lazy" decoding="async"><span>随机增益三选一</span></a></div>
+      <dialog class="gallery-dialog" aria-label="大图预览">
+        <form method="dialog"><button type="submit">关闭大图</button></form>
+      </dialog>
+    </section>
+    <div class="actions case-end"><a class="text-link" href="./index.html#work">← 返回全部作品</a><a class="text-link" href="./profile.html">在线简历 <span aria-hidden="true">→</span></a></div>
+  </article>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <small>黄涛｜Unity 客户端开发工程师</small>
+      <nav aria-label="页尾导航"><a href="./index.html#about">联系我</a><a class="github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </footer>
+</body>
+</html>

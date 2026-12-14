@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一枪就搞定 · 黄涛｜Unity 客户端开发工程师</title>
+  <meta name="description" content="玩家在跑酷过程中选择路线，穿越加减乘除算术门改变队伍规模，避开陷阱并在关底迎战敌人。">
+  <meta name="theme-color" content="#0b0e14">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="黄涛｜Unity 客户端开发工程师">
+  <meta property="og:title" content="一枪就搞定 · 黄涛｜Unity 客户端开发工程师">
+  <meta property="og:description" content="玩家在跑酷过程中选择路线，穿越加减乘除算术门改变队伍规模，避开陷阱并在关底迎战敌人。">
+  <meta property="og:image" content="https://portfolio.cllent.cn/assets/images/optimized/plane-rush-cover.webp">
+  <meta property="og:url" content="https://portfolio.cllent.cn/plane-rush.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://portfolio.cllent.cn/plane-rush.html">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./index.html" aria-label="Cllent 作品集首页">Cllent<span>.</span></a>
+      <nav aria-label="主导航">
+        <a href="./index.html#work">作品</a>
+        <a href="./technical-lab.html">技术专题</a>
+        <a href="./profile.html">简历</a>
+        <a href="./hire.html">招聘速览</a>
+        <a class="nav-github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap case">
+    <nav class="crumb" aria-label="面包屑"><a class="text-link" href="./index.html#work">← 返回作品集</a></nav>
+    <header class="case-heading">
+      <div>
+        <div class="feature-meta">Cocos Creator · 跑酷射击<span class="release">三平台上线</span></div>
+        <h1>一枪就搞定</h1>
+        <p class="sub">玩家在跑酷过程中选择路线，穿越加减乘除算术门改变队伍规模，避开陷阱并在关底迎战敌人。</p>
+      </div>
+      <div class="actions"><a class="button" href="https://yinchan.cn/game1/index.html" target="_blank" rel="noopener noreferrer">网页试玩 <span aria-hidden="true">↗</span></a>
+<a class="text-link" href="https://yinchan.cn/" target="_blank" rel="noopener noreferrer">隐蝉官网 <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <dl class="case-facts"><div><dt>团队规模</dt><dd>广州隐蝉网络科技有限公司 · 4 人团队</dd></div>
+<div><dt>开发周期</dt><dd>2025.12–2026.03</dd></div>
+<div><dt>个人角色</dt><dd>主程序</dd></div>
+<div><dt>技术栈</dt><dd>Cocos Creator 3.6.1 / TypeScript / GPU Instancing / uniSdk</dd></div></dl>
+    <section class="result">
+      <h2>项目最终效果</h2>
+      <figure class="case-media case-media--portrait">
+        <img src="./assets/images/optimized/plane-rush-gallery-01.webp" alt="关卡开始前的游戏界面" fetchpriority="high">
+<img src="./assets/images/optimized/plane-rush-gallery-02.webp" alt="队伍推进与路线选择" loading="lazy" decoding="async">
+<img src="./assets/images/optimized/plane-rush-gallery-03.webp" alt="算术门与前方敌人" loading="lazy" decoding="async">
+        <figcaption>选择算术门后队伍人数即时变化。玩家可以切换武器，利用人数和路线选择应对不同关卡。</figcaption>
+      </figure>
+
+    </section>
+    <div class="case-content">
+      <section><h2>个人负责模块</h2><p>在隐蝉实习期间担任主程序，负责跑酷射击、算术门、敌人与陷阱状态机、6 种武器、自定义碰撞和关卡机制，完成性能优化、广告接入与多平台交付。</p></section>
+      <section><h2>核心系统实现</h2><ul class="decisions">
+        <li><h3>队伍与算术门</h3><p>把加减乘除的结果应用到队伍人数。自定义碰撞负责判断队伍与算术门、陷阱和敌人的接触。</p></li>
+<li><h3>状态机与关卡</h3><p>用状态机管理不同敌人与陷阱的行为变化，组合 6 种武器、手工关卡与随机生成的关卡。</p></li>
+<li><h3>对象池与 GPU Instancing</h3><p>用对象池复用子弹、敌人与特效，减少频繁创建和销毁。对同类网格使用 GPU Instancing，减少重复的绘制提交。</p></li>
+<li><h3>广告与转化追踪</h3><p>通过 uniSdk 接入激励视频和插屏广告，用场景条件和冷却控制广告触发，接入巨量引擎转化追踪。</p></li>
+      </ul></section>
+      <section><h2>技术难点与解决方案</h2><p>小游戏有 20MB 包体要求。压缩图片和音频资源，并将资源分包加载，在保留关卡与玩法内容的同时满足包体限制。</p></section>
+      <section><h2>项目成果与发布平台</h2><p>交付并上线抖音、快手、微信小游戏版本。浏览器可直接试玩竖屏版本。</p>
+        <div class="actions"><a class="button" href="https://yinchan.cn/game1/index.html" target="_blank" rel="noopener noreferrer">网页试玩 <span aria-hidden="true">↗</span></a>
+<a class="text-link" href="https://yinchan.cn/" target="_blank" rel="noopener noreferrer">隐蝉官网 <span aria-hidden="true">↗</span></a></div>
+      </section>
+    </div>
+    <section class="gallery" id="gallery">
+      <h2>项目截图</h2>
+      <div class="gallery-grid"><a href="./assets/images/optimized/plane-rush-gallery-01.webp"><img src="./assets/images/optimized/plane-rush-gallery-01.webp" alt="关卡开始前的游戏界面" loading="lazy" decoding="async"><span>关卡开始前的游戏界面</span></a>
+<a href="./assets/images/optimized/plane-rush-gallery-02.webp"><img src="./assets/images/optimized/plane-rush-gallery-02.webp" alt="队伍推进与路线选择" loading="lazy" decoding="async"><span>队伍推进与路线选择</span></a>
+<a href="./assets/images/optimized/plane-rush-gallery-03.webp"><img src="./assets/images/optimized/plane-rush-gallery-03.webp" alt="算术门与前方敌人" loading="lazy" decoding="async"><span>算术门与前方敌人</span></a>
+<a href="./assets/images/optimized/plane-rush-gallery-04.webp"><img src="./assets/images/optimized/plane-rush-gallery-04.webp" alt="转盘奖励" loading="lazy" decoding="async"><span>转盘奖励</span></a>
+<a href="./assets/images/optimized/plane-rush-gallery-05.webp"><img src="./assets/images/optimized/plane-rush-gallery-05.webp" alt="任务与奖励面板" loading="lazy" decoding="async"><span>任务与奖励面板</span></a></div>
+      <dialog class="gallery-dialog" aria-label="大图预览">
+        <form method="dialog"><button type="submit">关闭大图</button></form>
+      </dialog>
+    </section>
+    <div class="actions case-end"><a class="text-link" href="./index.html#work">← 返回全部作品</a><a class="text-link" href="./profile.html">在线简历 <span aria-hidden="true">→</span></a></div>
+  </article>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <small>黄涛｜Unity 客户端开发工程师</small>
+      <nav aria-label="页尾导航"><a href="./index.html#about">联系我</a><a class="github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </footer>
+</body>
+</html>

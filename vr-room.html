@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VR 心理疗愈 · 黄涛｜Unity 客户端开发工程师</title>
+  <meta name="description" content="在 PICO VR 空间中与虚拟角色进行语音对话，也可以拿起手柄在空间中绘制线条，或在像素画布上创作。">
+  <meta name="theme-color" content="#0b0e14">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="黄涛｜Unity 客户端开发工程师">
+  <meta property="og:title" content="VR 心理疗愈 · 黄涛｜Unity 客户端开发工程师">
+  <meta property="og:description" content="在 PICO VR 空间中与虚拟角色进行语音对话，也可以拿起手柄在空间中绘制线条，或在像素画布上创作。">
+  <meta property="og:image" content="https://portfolio.cllent.cn/assets/images/optimized/vr-room-cover.webp">
+  <meta property="og:url" content="https://portfolio.cllent.cn/vr-room.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://portfolio.cllent.cn/vr-room.html">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./index.html" aria-label="Cllent 作品集首页">Cllent<span>.</span></a>
+      <nav aria-label="主导航">
+        <a href="./index.html#work">作品</a>
+        <a href="./technical-lab.html">技术专题</a>
+        <a href="./profile.html">简历</a>
+        <a href="./hire.html">招聘速览</a>
+        <a class="nav-github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap case">
+    <nav class="crumb" aria-label="面包屑"><a class="text-link" href="./index.html#work">← 返回作品集</a></nav>
+    <header class="case-heading">
+      <div>
+        <div class="feature-meta">Unity · PICO VR<span class="release">VR 交互</span></div>
+        <h1>VR 心理疗愈</h1>
+        <p class="sub">在 PICO VR 空间中与虚拟角色进行语音对话，也可以拿起手柄在空间中绘制线条，或在像素画布上创作。</p>
+      </div>
+      <div class="actions"><a class="button" href="https://github.com/Cllent7/Cllent_Completed_projects" target="_blank" rel="noopener noreferrer">试玩构建合集 <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <dl class="case-facts"><div><dt>团队规模</dt><dd>3 人团队</dd></div>
+<div><dt>开发周期</dt><dd>2025.12–2026.02</dd></div>
+<div><dt>个人角色</dt><dd>主程序</dd></div>
+<div><dt>技术栈</dt><dd>Unity / C# / PICO VR / XAsset / Line Renderer</dd></div></dl>
+    <section class="result">
+      <h2>项目最终效果</h2>
+      <figure class="case-media">
+        <img src="./assets/images/optimized/vr-room-cover.webp" alt="VR 心理疗愈项目画面" fetchpriority="high">
+        <figcaption>用户用语音与虚拟角色交流，使用手柄在三维空间和像素画布上绘画。</figcaption>
+      </figure>
+      <div class="clip">
+    <a class="clip-trigger" href="https://cllent-personal-portfolic.oss-cn-beijing.aliyuncs.com/Video/vr-room.mp4" data-poster="./assets/images/optimized/vr-room-cover.webp" data-codec="H.264" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> 播放实机视频</a>
+  </div>
+    </section>
+    <div class="case-content">
+      <section><h2>个人负责模块</h2><p>负责 PICO VR 适配、语音交互流程、空间绘画与像素绘画，使用 XAsset 管理异步资源加载。</p></section>
+      <section><h2>核心系统实现</h2><ul class="decisions">
+        <li><h3>语音交互</h3><p>把语音识别得到的文字传给对话模型，再将模型回复转为语音播放，串联识别、请求、合成与播放。</p></li>
+<li><h3>两种绘画方式</h3><p>用 Line Renderer 将手柄移动轨迹绘制为空间线条。像素绘画则将输入映射到网格贴图，在对应的像素格中着色。</p></li>
+      </ul></section>
+      <section><h2>技术难点与解决方案</h2><p>语音识别、模型回复和语音合成分别异步返回。按各阶段的完成顺序衔接请求与播放，让用户听到对应轮次的回复。场景资源则交给 XAsset 异步加载。</p></section>
+      <section><h2>项目成果与发布平台</h2><p>完成 PICO VR 设备适配，交付支持语音对话、空间绘画与像素绘画的 Unity 体验版本。</p>
+        <div class="actions"><a class="button" href="https://github.com/Cllent7/Cllent_Completed_projects" target="_blank" rel="noopener noreferrer">试玩构建合集 <span aria-hidden="true">↗</span></a></div>
+      </section>
+    </div>
+    <section class="gallery" id="gallery">
+      <h2>项目截图</h2>
+      <div class="gallery-grid"><a href="./assets/images/optimized/vr-room-gallery-01.webp"><img src="./assets/images/optimized/vr-room-gallery-01.webp" alt="横版项目介绍" loading="lazy" decoding="async"><span>横版项目介绍</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-02.webp"><img src="./assets/images/optimized/vr-room-gallery-02.webp" alt="竖版项目介绍" loading="lazy" decoding="async"><span>竖版项目介绍</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-03.webp"><img src="./assets/images/optimized/vr-room-gallery-03.webp" alt="室内交互场景" loading="lazy" decoding="async"><span>室内交互场景</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-04.webp"><img src="./assets/images/optimized/vr-room-gallery-04.webp" alt="冥想入口" loading="lazy" decoding="async"><span>冥想入口</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-05.webp"><img src="./assets/images/optimized/vr-room-gallery-05.webp" alt="虚拟角色对话场景" loading="lazy" decoding="async"><span>虚拟角色对话场景</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-06.webp"><img src="./assets/images/optimized/vr-room-gallery-06.webp" alt="场景内交互指引" loading="lazy" decoding="async"><span>场景内交互指引</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-07.webp"><img src="./assets/images/optimized/vr-room-gallery-07.webp" alt="手柄交互" loading="lazy" decoding="async"><span>手柄交互</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-08.webp"><img src="./assets/images/optimized/vr-room-gallery-08.webp" alt="对话信息面板" loading="lazy" decoding="async"><span>对话信息面板</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-09.webp"><img src="./assets/images/optimized/vr-room-gallery-09.webp" alt="沉浸式展厅" loading="lazy" decoding="async"><span>沉浸式展厅</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-10.webp"><img src="./assets/images/optimized/vr-room-gallery-10.webp" alt="户外场景" loading="lazy" decoding="async"><span>户外场景</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-11.webp"><img src="./assets/images/optimized/vr-room-gallery-11.webp" alt="海边场景" loading="lazy" decoding="async"><span>海边场景</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-12.webp"><img src="./assets/images/optimized/vr-room-gallery-12.webp" alt="虚拟展厅漫游" loading="lazy" decoding="async"><span>虚拟展厅漫游</span></a>
+<a href="./assets/images/optimized/vr-room-gallery-13.webp"><img src="./assets/images/optimized/vr-room-gallery-13.webp" alt="手柄绘画演示" loading="lazy" decoding="async"><span>手柄绘画演示</span></a></div>
+      <dialog class="gallery-dialog" aria-label="大图预览">
+        <form method="dialog"><button type="submit">关闭大图</button></form>
+      </dialog>
+    </section>
+    <div class="actions case-end"><a class="text-link" href="./index.html#work">← 返回全部作品</a><a class="text-link" href="./profile.html">在线简历 <span aria-hidden="true">→</span></a></div>
+  </article>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <small>黄涛｜Unity 客户端开发工程师</small>
+      <nav aria-label="页尾导航"><a href="./index.html#about">联系我</a><a class="github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,507 @@
+{
+  "baseUrl": "https://portfolio.cllent.cn/",
+  "github": "https://github.com/Cllent7",
+  "email": "ddo0o@qq.com",
+  "shareImage": "./assets/images/optimized/element-knight-cover-latest.webp",
+  "heroImage": "./assets/images/optimized/element-knight-cover-2064.webp",
+  "playableHub": {
+    "link": "https://github.com/Cllent7/Cllent_Completed_projects",
+    "image": "./assets/images/optimized/playable-builds-cover.webp"
+  },
+  "profile": {
+    "name": "黄涛",
+    "location": "广州",
+    "phone": "17819332325",
+    "position": "Unity 客户端开发工程师",
+    "focus": "Gameplay · Systems · Rendering",
+    "summary": "专注 Unity / C# 游戏玩法、系统开发与客户端工程实践，具备 Steam 游戏发行、商业项目交付及 GPU 性能分析经验，持续深入实时渲染与图形优化。"
+  },
+  "projects": [
+    {
+      "id": "element-knight",
+      "title": "万象回廊：元素",
+      "image": "./assets/images/optimized/element-knight-cover-latest.webp",
+      "gallery": [
+        "./assets/images/optimized/element-knight-gallery-01.webp",
+        "./assets/images/optimized/element-knight-gallery-02.webp",
+        "./assets/images/optimized/element-knight-gallery-03.webp",
+        "./assets/images/optimized/element-knight-gallery-04.webp",
+        "./assets/images/optimized/element-knight-gallery-05.webp",
+        "./assets/images/optimized/element-knight-gallery-06.webp",
+        "./assets/images/optimized/element-knight-gallery-07.webp",
+        "./assets/images/optimized/element-knight-gallery-08.webp",
+        "./assets/images/optimized/element-knight-gallery-09.webp",
+        "./assets/images/optimized/element-knight-gallery-10.webp",
+        "./assets/images/optimized/element-knight-gallery-11.webp",
+        "./assets/images/optimized/element-knight-gallery-12.webp"
+      ],
+      "video": "https://cllent-personal-portfolic.oss-cn-beijing.aliyuncs.com/Video/element-knight.mp4",
+      "category": "Unity 2D · Roguelike",
+      "release": "Steam 正式发行",
+      "art": "./assets/images/optimized/element-knight-gallery-01.webp",
+      "team": "3 人独立开发团队",
+      "role": "Unity 客户端主程序",
+      "period": "2026.01–2026.11",
+      "brief": "从水、冰元素反应到程序化地牢，负责战斗系统、局内成长、寻路和存档。2026.11.02 正式上线 Steam。",
+      "intro": "在随机生成的地牢中切换水箭与冰箭，利用湿润、冻结与易伤控制战斗节奏。每局通过随机增益选择不同的成长路线。",
+      "stack": "Unity 2D / C# / ScriptableObject / Edgar.Unity / A* / Steamworks.NET",
+      "result": "水箭附着湿润，冰箭触发冻结。技能、掉落与随机增益共同改变每一局的战斗方式。",
+      "responsibility": "在 3 人独立开发团队担任 Unity 客户端主程序，负责元素战斗、随机增益、地牢生成与寻路、输入、存档和 Steam 集成，开发客户端运行时长与版本信息上报模块。",
+      "systems": [
+        [
+          "元素反应与局内成长",
+          "将水、冰命中产生的异常状态叠加到目标上。水箭先附着湿润，再用冰箭触发冻结与易伤。随机增益可以强化元素效果、属性或续航。"
+        ],
+        [
+          "战斗架构与配置",
+          "以 MVC + Facade 组织战斗模块，用事件分发传递状态变化。敌人、技能和掉落分别由 ScriptableObject 配置。Unity Input System 统一管理输入。"
+        ],
+        [
+          "程序化地牢与 A* 寻路",
+          "用 Edgar.Unity 生成房间和走廊，组合普通房、精英房、宝箱房与 Boss 房。在生成的布局上用 A* 计算路径，进入战斗房后锁门，清敌后开放路线。"
+        ],
+        [
+          "本地存档与 Steam 集成",
+          "采用 JSON 原子写入保存本地进度，降低写入中断损坏原存档的风险。通过 Steamworks.NET 接入 Steam 云存档。"
+        ]
+      ],
+      "challenge": "随机地牢让房间位置和路线每局都发生变化。将房间的战斗规则与空间布局分开，房间类型决定何时开门，A* 负责在当前地图中寻找可行路径。",
+      "published": "3 人独立开发团队作品，于 2026.11.02 正式上线 Steam，支持 Steam 云存档。",
+      "links": [
+        [
+          "Steam 商店",
+          "https://store.steampowered.com/app/5074450/"
+        ],
+        [
+          "试玩构建合集",
+          "https://github.com/Cllent7/Cllent_Completed_projects"
+        ],
+        [
+          "运营看板（需登录）",
+          "https://wanxiang-ops.cllent.cn/"
+        ]
+      ],
+      "captions": [
+        "地牢内的冰元素范围攻击",
+        "战斗中的冻结效果与伤害反馈",
+        "敌人介绍界面",
+        "局内升级选项",
+        "游戏主菜单",
+        "设置菜单",
+        "角色与道具界面",
+        "冰元素攻击",
+        "技能说明与切换",
+        "地牢房间内的元素战斗",
+        "角色属性面板",
+        "随机增益三选一"
+      ]
+    },
+    {
+      "id": "plane-rush",
+      "title": "一枪就搞定",
+      "image": "./assets/images/optimized/plane-rush-cover.webp",
+      "gallery": [
+        "./assets/images/optimized/plane-rush-gallery-01.webp",
+        "./assets/images/optimized/plane-rush-gallery-02.webp",
+        "./assets/images/optimized/plane-rush-gallery-03.webp",
+        "./assets/images/optimized/plane-rush-gallery-04.webp",
+        "./assets/images/optimized/plane-rush-gallery-05.webp"
+      ],
+      "category": "Cocos Creator · 跑酷射击",
+      "release": "三平台上线",
+      "art": "./assets/images/optimized/plane-rush-gallery-03.webp",
+      "team": "广州隐蝉网络科技有限公司 · 4 人团队",
+      "role": "主程序",
+      "period": "2025.12–2026.03",
+      "brief": "开发跑酷射击、算术门与状态机，完成渲染优化、资源分包和广告接入。已上线抖音、快手及微信小游戏。",
+      "intro": "玩家在跑酷过程中选择路线，穿越加减乘除算术门改变队伍规模，避开陷阱并在关底迎战敌人。",
+      "stack": "Cocos Creator 3.6.1 / TypeScript / GPU Instancing / uniSdk",
+      "result": "选择算术门后队伍人数即时变化。玩家可以切换武器，利用人数和路线选择应对不同关卡。",
+      "responsibility": "在隐蝉实习期间担任主程序，负责跑酷射击、算术门、敌人与陷阱状态机、6 种武器、自定义碰撞和关卡机制，完成性能优化、广告接入与多平台交付。",
+      "systems": [
+        [
+          "队伍与算术门",
+          "把加减乘除的结果应用到队伍人数。自定义碰撞负责判断队伍与算术门、陷阱和敌人的接触。"
+        ],
+        [
+          "状态机与关卡",
+          "用状态机管理不同敌人与陷阱的行为变化，组合 6 种武器、手工关卡与随机生成的关卡。"
+        ],
+        [
+          "对象池与 GPU Instancing",
+          "用对象池复用子弹、敌人与特效，减少频繁创建和销毁。对同类网格使用 GPU Instancing，减少重复的绘制提交。"
+        ],
+        [
+          "广告与转化追踪",
+          "通过 uniSdk 接入激励视频和插屏广告，用场景条件和冷却控制广告触发，接入巨量引擎转化追踪。"
+        ]
+      ],
+      "challenge": "小游戏有 20MB 包体要求。压缩图片和音频资源，并将资源分包加载，在保留关卡与玩法内容的同时满足包体限制。",
+      "published": "交付并上线抖音、快手、微信小游戏版本。浏览器可直接试玩竖屏版本。",
+      "links": [
+        [
+          "网页试玩",
+          "https://yinchan.cn/game1/index.html"
+        ],
+        [
+          "隐蝉官网",
+          "https://yinchan.cn/"
+        ]
+      ],
+      "captions": [
+        "关卡开始前的游戏界面",
+        "队伍推进与路线选择",
+        "算术门与前方敌人",
+        "转盘奖励",
+        "任务与奖励面板"
+      ]
+    },
+    {
+      "id": "wanlv-lake",
+      "title": "万绿湖绿色生态旅游虚拟仿真体验系统",
+      "image": "./assets/images/optimized/wanlv-lake-cover.webp",
+      "gallery": [
+        "./assets/images/optimized/wanlv-lake-gallery-01.webp",
+        "./assets/images/optimized/wanlv-lake-gallery-02.webp",
+        "./assets/images/optimized/wanlv-lake-gallery-03.webp",
+        "./assets/images/optimized/wanlv-lake-gallery-04.webp",
+        "./assets/images/optimized/wanlv-lake-gallery-05.webp",
+        "./assets/images/optimized/wanlv-lake-gallery-06.webp",
+        "./assets/images/optimized/wanlv-lake-gallery-07.webp",
+        "./assets/images/optimized/wanlv-lake-gallery-08.webp",
+        "./assets/images/optimized/wanlv-lake-gallery-10.webp",
+        "./assets/images/optimized/wanlv-lake-gallery-11.webp",
+        "./assets/images/optimized/wanlv-lake-gallery-12.webp"
+      ],
+      "short": "万绿湖虚拟仿真",
+      "category": "Unity WebGL · 虚拟展馆",
+      "release": "校企合作",
+      "team": "校企合作 · 10 人团队",
+      "role": "主程序 / 前后端联调",
+      "period": "2026.02–2026.06",
+      "brief": "开发 WebGL 漫游与模型交互，联调 CMS，支持 11 个展区的图文与视频在线更新。",
+      "intro": "通过浏览器进入万绿湖展馆，在不同展区漫游，点选模型阅读生态资料，并通过互动游戏了解当地环境。",
+      "stack": "Unity WebGL / C# / Raycast / CMS",
+      "result": "参观者可以在展馆与户外场景之间传送，选择模型查看图文和视频，并体验科普互动游戏。",
+      "responsibility": "负责 Unity WebGL 展馆漫游、场景传送、Raycast 模型交互与前后端联调，参与 4 款科普互动游戏开发。",
+      "systems": [
+        [
+          "展馆漫游与模型交互",
+          "通过场景传送连接不同展区。用 Raycast 判断选中的三维模型，再展示对应的物种、水利工程或历史资料。"
+        ],
+        [
+          "展区内容更新",
+          "对接合作团队的内容管理系统（CMS），按展区加载图文和视频，让内容维护与 Unity 交互逻辑分开。"
+        ]
+      ],
+      "challenge": "11 个展区的资料需要持续维护。将展区与 CMS 中对应的图文和视频关联，内容变动通过 CMS 在线更新，减少因资料修改而重新打包 WebGL 的工作。",
+      "published": "校企合作团队完成 Unity WebGL 虚拟展馆，支持 11 个展区的内容在线更新，包含 4 款科普互动游戏。",
+      "links": [],
+      "captions": [
+        "户外生态漫游",
+        "古街场景",
+        "历史报刊展示",
+        "植物标本与说明",
+        "物种图文资料",
+        "水利工程互动界面",
+        "展馆拼图游戏",
+        "垃圾分类互动游戏",
+        "水母模型与科普说明",
+        "湖区漫游与说明面板",
+        "主展厅与传送入口"
+      ]
+    },
+    {
+      "id": "vr-room",
+      "title": "VR 心理疗愈",
+      "image": "./assets/images/optimized/vr-room-cover.webp",
+      "gallery": [
+        "./assets/images/optimized/vr-room-gallery-01.webp",
+        "./assets/images/optimized/vr-room-gallery-02.webp",
+        "./assets/images/optimized/vr-room-gallery-03.webp",
+        "./assets/images/optimized/vr-room-gallery-04.webp",
+        "./assets/images/optimized/vr-room-gallery-05.webp",
+        "./assets/images/optimized/vr-room-gallery-06.webp",
+        "./assets/images/optimized/vr-room-gallery-07.webp",
+        "./assets/images/optimized/vr-room-gallery-08.webp",
+        "./assets/images/optimized/vr-room-gallery-09.webp",
+        "./assets/images/optimized/vr-room-gallery-10.webp",
+        "./assets/images/optimized/vr-room-gallery-11.webp",
+        "./assets/images/optimized/vr-room-gallery-12.webp",
+        "./assets/images/optimized/vr-room-gallery-13.webp"
+      ],
+      "video": "https://cllent-personal-portfolic.oss-cn-beijing.aliyuncs.com/Video/vr-room.mp4",
+      "category": "Unity · PICO VR",
+      "release": "VR 交互",
+      "team": "3 人团队",
+      "role": "主程序",
+      "period": "2025.12–2026.02",
+      "brief": "在 PICO VR 中串联语音识别、模型对话与语音播报，开发空间绘画和像素绘画。",
+      "intro": "在 PICO VR 空间中与虚拟角色进行语音对话，也可以拿起手柄在空间中绘制线条，或在像素画布上创作。",
+      "stack": "Unity / C# / PICO VR / XAsset / Line Renderer",
+      "result": "用户用语音与虚拟角色交流，使用手柄在三维空间和像素画布上绘画。",
+      "responsibility": "负责 PICO VR 适配、语音交互流程、空间绘画与像素绘画，使用 XAsset 管理异步资源加载。",
+      "systems": [
+        [
+          "语音交互",
+          "把语音识别得到的文字传给对话模型，再将模型回复转为语音播放，串联识别、请求、合成与播放。"
+        ],
+        [
+          "两种绘画方式",
+          "用 Line Renderer 将手柄移动轨迹绘制为空间线条。像素绘画则将输入映射到网格贴图，在对应的像素格中着色。"
+        ]
+      ],
+      "challenge": "语音识别、模型回复和语音合成分别异步返回。按各阶段的完成顺序衔接请求与播放，让用户听到对应轮次的回复。场景资源则交给 XAsset 异步加载。",
+      "published": "完成 PICO VR 设备适配，交付支持语音对话、空间绘画与像素绘画的 Unity 体验版本。",
+      "links": [
+        [
+          "试玩构建合集",
+          "https://github.com/Cllent7/Cllent_Completed_projects"
+        ]
+      ],
+      "captions": [
+        "横版项目介绍",
+        "竖版项目介绍",
+        "室内交互场景",
+        "冥想入口",
+        "虚拟角色对话场景",
+        "场景内交互指引",
+        "手柄交互",
+        "对话信息面板",
+        "沉浸式展厅",
+        "户外场景",
+        "海边场景",
+        "虚拟展厅漫游",
+        "手柄绘画演示"
+      ]
+    },
+    {
+      "id": "buran",
+      "title": "本然 BURAN",
+      "category": "Web · 微信小程序",
+      "release": "Web 与小程序已上线",
+      "image": "./assets/images/optimized/buran-wechat.webp",
+      "gallery": [
+        "./assets/images/optimized/buran-wechat.webp",
+        "./assets/images/optimized/buran-web.webp",
+        "./assets/images/optimized/buran-weekly.webp"
+      ],
+      "captions": [
+        "微信小程序 · 今日记录",
+        "Web · 首页与 AI 搭子",
+        "本然 · 七日回顾海报"
+      ],
+      "brief": "跨端记录训练、饮食和身体数据，支持 AI 搭子、七日回顾与小队协作。",
+      "intro": "本然 BURAN 是一款手机优先的训练与饮食记录工具。用户可以从 Web 和微信小程序记录日常，用周报回顾进度，也可以加入小队或向 AI 搭子描述一条记录。",
+      "responsibility": "负责 Web 和微信小程序的功能落地、共享业务逻辑、服务端 API、数据同步与运营看板，也负责产品发布和后续维护。",
+      "systems": [
+        [
+          "双端共享业务规则",
+          "Web 使用 React 与 Dexie，微信小程序使用 Taro 与本地存储。记录结构、校验和同步逻辑集中到共享包，平台存储由各端适配。"
+        ],
+        [
+          "从本地记录到账号同步",
+          "采用本地优先策略。账号登录后，可将记录与 PostgreSQL 服务端同步，支持跨设备继续记录和回顾。"
+        ],
+        [
+          "把 AI 对话接入记录流程",
+          "DeepSeek 接入放在服务端。训练或饮食字段先做结构校验，再进入确认或保存流程。"
+        ],
+        [
+          "为发布和维护提供可见性",
+          "上线 Web 和微信小程序，制作七日回顾海报，并通过运营看板汇总设备、注册趋势、AI 对话及同步数据。"
+        ]
+      ],
+      "stack": "React / TypeScript / Dexie / Taro / Node.js / PostgreSQL",
+      "published": "Web 版可通过 cllent.cn 直接打开，微信小程序在微信中搜索「本然」。项目也有 Android 本地安装构建。",
+      "links": [
+        [
+          "打开本然",
+          "https://cllent.cn/"
+        ],
+        [
+          "运营看板（需登录）",
+          "https://benran-ops.cllent.cn/"
+        ]
+      ]
+    },
+    {
+      "id": "physics-illusion",
+      "title": "物理幻境之旅",
+      "image": "./assets/images/optimized/physics-illusion-cover-latest.webp",
+      "gallery": [
+        "./assets/images/optimized/physics-illusion-gallery-01.webp",
+        "./assets/images/optimized/physics-illusion-gallery-02.webp",
+        "./assets/images/optimized/physics-illusion-gallery-03.webp"
+      ],
+      "video": "https://cllent-personal-portfolic.oss-cn-beijing.aliyuncs.com/Video/physics-illusion.mp4",
+      "category": "PC / Unity 3D",
+      "release": "3D Physics Simulation",
+      "brief": "用可操作的三维实验呈现浮力、热学、自由落体和摩擦力。",
+      "intro": "面向课堂场景的 3D 交互式物理实验仿真软件，把抽象公式与危险或难以复现实验转化为可观察、可操作、可验证的体验。",
+      "responsibility": "负责多个实验舱的交互流程与物理表现实现，围绕浮力、热学、自由落体和摩擦力建立教学可视化反馈。",
+      "stack": "Unity 3D / Rigidbody / Collider / Raycast / FSM",
+      "systems": [
+        [
+          "浮力系统",
+          "根据排开液体体积与物体姿态逐帧计算并施加浮力。"
+        ],
+        [
+          "热学系统",
+          "通过热气球、加热器与密度变化构建可见的实验反馈。"
+        ],
+        [
+          "实验流程系统",
+          "大厅、任务、传送门与验证阶段形成完整闭环。"
+        ],
+        [
+          "教学反馈系统",
+          "帮助学习者从观察、操作到验证理解物理结论。"
+        ]
+      ],
+      "published": "PC 端 Unity 3D 物理实验仿真软件。",
+      "links": [
+        [
+          "试玩构建合集",
+          "https://github.com/Cllent7/Cllent_Completed_projects"
+        ]
+      ],
+      "codec": "HEVC",
+      "captions": [
+        "实验区域入口",
+        "物理幻境之旅主菜单",
+        "实验交互说明"
+      ]
+    },
+    {
+      "id": "wisdom-strength",
+      "title": "预制力逃",
+      "image": "./assets/images/optimized/wisdom-strength-cover.webp",
+      "gallery": [
+        "./assets/images/optimized/wisdom-strength-gallery-01.webp",
+        "./assets/images/optimized/wisdom-strength-gallery-02.webp",
+        "./assets/images/optimized/wisdom-strength-gallery-03.webp",
+        "./assets/images/optimized/wisdom-strength-gallery-04.webp",
+        "./assets/images/optimized/wisdom-strength-gallery-05.webp",
+        "./assets/images/optimized/wisdom-strength-gallery-06.webp",
+        "./assets/images/optimized/wisdom-strength-gallery-07.webp",
+        "./assets/images/optimized/wisdom-strength-gallery-08.webp",
+        "./assets/images/optimized/wisdom-strength-gallery-09.webp"
+      ],
+      "video": "https://cllent-personal-portfolic.oss-cn-beijing.aliyuncs.com/Video/wisdom-strength.mp4",
+      "category": "72 小时 GameJam",
+      "release": "2025.10",
+      "brief": "72 小时 GameJam 双人解谜，围绕非对称能力设计关卡机关。",
+      "intro": "72 小时 GameJam 双人合作解谜作品，以力量与智慧角色的非对称能力配合为主题，兼顾剧情推进与关卡协作。",
+      "responsibility": "负责中后期第四、第五关白盒搭建与机关实现，完成多节点联动、状态同步与基础 UI 框架支持。",
+      "stack": "Unity 2D / UGUI / Git",
+      "systems": [
+        [
+          "双角色机制",
+          "力量角色负责重物与平台，智慧角色负责精细机关触发。"
+        ],
+        [
+          "后期关卡系统",
+          "多节点机关链、同步门锁与白盒验证配合推进。"
+        ],
+        [
+          "UI 框架",
+          "在极短开发周期内提供必要提示与交互反馈。"
+        ],
+        [
+          "团队工作流",
+          "程序、策划、美术快速对齐需求并及时交付。"
+        ]
+      ],
+      "published": "独立负责中后期关卡的白盒搭建与机制验证，随团队获得省级优胜奖。",
+      "links": [
+        [
+          "试玩构建合集",
+          "https://github.com/Cllent7/Cllent_Completed_projects"
+        ]
+      ],
+      "codec": "HEVC",
+      "captions": [
+        "游戏横版海报",
+        "游戏竖版海报",
+        "双角色与主菜单",
+        "剧情漫画",
+        "双人协作关卡",
+        "角色故事",
+        "平台机关关卡",
+        "关卡漫画",
+        "双人跳跃与平台机关"
+      ]
+    },
+    {
+      "id": "justice-raid",
+      "title": "废弃工厂的正义突袭",
+      "image": "./assets/images/optimized/justice-raid-cover-latest.webp",
+      "gallery": [
+        "./assets/images/optimized/justice-raid-gallery-01.webp",
+        "./assets/images/optimized/justice-raid-gallery-02.webp",
+        "./assets/images/optimized/justice-raid-gallery-03.webp",
+        "./assets/images/optimized/justice-raid-gallery-04.webp",
+        "./assets/images/optimized/justice-raid-gallery-05.webp",
+        "./assets/images/optimized/justice-raid-gallery-06.webp",
+        "./assets/images/optimized/justice-raid-gallery-07.webp",
+        "./assets/images/optimized/justice-raid-gallery-08.webp",
+        "./assets/images/optimized/justice-raid-gallery-09.webp",
+        "./assets/images/optimized/justice-raid-gallery-10.webp",
+        "./assets/images/optimized/justice-raid-gallery-11.webp",
+        "./assets/images/optimized/justice-raid-gallery-12.webp",
+        "./assets/images/optimized/justice-raid-gallery-13.webp",
+        "./assets/images/optimized/justice-raid-gallery-14.webp"
+      ],
+      "video": "https://cllent-personal-portfolic.oss-cn-beijing.aliyuncs.com/Video/justice-raid.mp4",
+      "category": "CMIT 国赛三等奖",
+      "release": "2024.11–2025.01",
+      "brief": "独立开发的第一人称生存游戏，使用状态机控制敌人行为，以对象池管理战斗资源。",
+      "intro": "第一人称 3D 生存射击作品，围绕有限资源、僵尸追击与场景压迫感构建高强度战斗节奏。",
+      "responsibility": "独立完成射击体验、僵尸 AI 状态机、MVC 分层、战斗 UI 与对象池优化，确保项目既能跑通玩法，也能稳定演示。",
+      "stack": "Unity 3D / Physics / Raycast / UGUI / NavMesh Agent / MVC",
+      "systems": [
+        [
+          "射击系统",
+          "射线命中、碰撞反馈、补给拾取与资源压力共同塑造节奏。"
+        ],
+        [
+          "敌人 AI",
+          "巡逻、发现、追击、攻击与失去目标后的状态回退完整闭环。"
+        ],
+        [
+          "资源系统",
+          "弹药、医疗包与道具限制提升生存紧张感。"
+        ],
+        [
+          "性能系统",
+          "统一对象池调度战斗中高频生成与销毁对象。"
+        ]
+      ],
+      "published": "获得 CMIT 全国赛事三等奖。",
+      "links": [
+        [
+          "试玩构建合集",
+          "https://github.com/Cllent7/Cllent_Completed_projects"
+        ]
+      ],
+      "codec": "HEVC",
+      "captions": [
+        "游戏开始界面",
+        "关卡提示",
+        "敌人接近时的画面",
+        "主菜单",
+        "战斗中的受击反馈",
+        "场景探索",
+        "工厂室内实机画面",
+        "走廊场景",
+        "工厂夜间场景",
+        "敌人特写",
+        "瞄准视图",
+        "失败提示",
+        "室外场景",
+        "场景编辑视图"
+      ]
+    }
+  ]
+}

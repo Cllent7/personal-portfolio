@@ -1,13 +1,82 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Technical Lab｜黄涛 · Unity 客户端开发</title><meta name="description" content="Unity Profiling、GPU 优化、URP 光照与 Shader 技术记录。"><link rel="stylesheet" href="./styles.css"></head><body>
-<main class="app-shell"><a class="back-button" href="./index.html">返回作品集</a><section class="lab-intro"><p class="kicker">TECHNICAL LAB / CONTINUOUS NOTES</p><h1>技术专题</h1><p>记录 Unity 客户端工程、实时渲染与性能分析实践。只发布可公开的项目素材和可复现结论；未完成或缺少验证数据的主题明确标注为持续建设。</p></section>
-<section class="lab-grid">
-<article class="lab-card"><small>01 / PROFILING</small><h3>Unity Profiling</h3><p>CPU / GPU / GC / Memory：分析方法、采样条件、性能瓶颈与验证流程。</p><p><strong>状态：</strong>持续建设</p></article>
-<article class="lab-card"><small>02 / GPU OPTIMIZATION</small><h3>GPU Optimization</h3><p>RenderDoc / PIX、纹理带宽、Draw Call、Overdraw、GPU Instancing。西山居纹理格式优化案例仅展示获准公开的信息。</p><p><strong>状态：</strong>已有实习实践，案例细节待整理</p></article>
-<article class="lab-card"><small>03 / URP & LIGHTING</small><h3>URP & Lighting</h3><p>URP 渲染流程、PBR、GI、Lightmap、Reflection Probe 与后处理调优。</p><p><strong>状态：</strong>已有棱镜项目实践，公开素材待确认</p></article>
-<article class="lab-card"><small>04 / SHADER</small><h3>Shader / ShaderGraph</h3><p>ShaderGraph、HLSL、水体、Fresnel 与纹理混合等图形效果实现。</p><p><strong>状态：</strong>持续建设</p></article>
-</section>
-<section class="hire-section"><h2>案例撰写规范</h2><div class="lab-card"><p>问题背景 → 分析方法 → 实现过程 → 测试环境 → 优化前后数据 → 结论与限制。无测试数据不编造性能数字；公司内部项目截图、代码和数据未经许可不公开。</p></div></section>
-<div class="quick-links"><a href="./hire.html">招聘专用页</a><a href="./profile.html">在线简历</a><a href="mailto:ddo0o@qq.com">联系我</a></div>
-</main></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技术专题 · 黄涛｜Unity 客户端开发工程师</title>
+  <meta name="description" content="Unity 性能分析、GPU 纹理带宽优化、URP 光照与 Shader 实践记录。">
+  <meta name="theme-color" content="#0b0e14">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="黄涛｜Unity 客户端开发工程师">
+  <meta property="og:title" content="技术专题 · 黄涛｜Unity 客户端开发工程师">
+  <meta property="og:description" content="Unity 性能分析、GPU 纹理带宽优化、URP 光照与 Shader 实践记录。">
+  <meta property="og:image" content="https://portfolio.cllent.cn/assets/images/optimized/material-study.webp">
+  <meta property="og:url" content="https://portfolio.cllent.cn/technical-lab.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://portfolio.cllent.cn/technical-lab.html">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./index.html" aria-label="Cllent 作品集首页">Cllent<span>.</span></a>
+      <nav aria-label="主导航">
+        <a href="./index.html#work">作品</a>
+        <a href="./technical-lab.html" aria-current="page">技术专题</a>
+        <a href="./profile.html">简历</a>
+        <a href="./hire.html">招聘速览</a>
+        <a class="nav-github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+
+  <div class="wrap lab">
+    <header class="lab-intro">
+      <div>
+        <p class="kicker">Technical Lab</p>
+        <h1>技术专题</h1>
+        <p>记录 Unity 客户端开发中的性能分析、渲染实践与测试条件。</p>
+      </div>
+      <figure><img src="./assets/images/optimized/material-study.webp" alt="不同材质的光照与反射示意图" fetchpriority="high"><figcaption>材质球示意图</figcaption></figure>
+    </header>
+    <nav aria-label="专题分类"><a href="#profiling">Unity Profiling</a><a href="#gpu">GPU Optimization</a><a href="#lighting">URP &amp; Lighting</a><a href="#shader">Shader</a></nav>
+    <section id="profiling">
+    <header><h2>Unity Profiling</h2><p>CPU / GPU / GC / Memory</p></header>
+    <div><p class="pending">持续建设</p></div>
+  </section>
+<section id="gpu">
+    <header><h2>GPU Optimization</h2><p>DrawCall / Overdraw / Instancing / Texture</p></header>
+    <div><h3>粒子渲染中的纹理带宽开销</h3><dl><div><dt>问题背景</dt><dd>在金山西山居参与《剑网3重制版》商业版本迭代时，排查粒子渲染的 GPU 耗时问题。</dd></div>
+<div><dt>分析方法</dt><dd>独立使用 RenderDoc、PIX 及内部性能分析工具定位 GPU 瓶颈，分析粒子绘制中的纹理带宽开销。</dd></div>
+<div><dt>实现过程</dt><dd>针对产生带宽开销的粒子纹理调整纹理格式。</dd></div>
+<div><dt>测试环境</dt><dd>《剑网3重制版》项目环境。设备型号、画质参数和内部构建信息未公开。</dd></div>
+<div><dt>优化前后数据</dt><dd>调整后 GPU 耗时降低约 2ms。没有公开调整前后的绝对耗时。</dd></div>
+<div><dt>结论与限制</dt><dd>这次优化针对特定粒子渲染场景，结果不能直接换算成整款游戏的帧率提升。</dd></div></dl></div>
+  </section>
+<section id="lighting">
+    <header><h2>URP &amp; Lighting</h2><p>PBR / GI / Lightmap / Reflection Probe</p></header>
+    <div><h3>棱镜 Unity 虚拟仿真场景的光照与材质</h3><dl><div><dt>问题背景</dt><dd>在广州棱镜科技有限公司负责 Unity 虚拟仿真客户端开发、场景交互与美术资源接入。</dd></div>
+<div><dt>分析方法</dt><dd>从场景间接光照、物体表面材质和画面后期三个环节检查最终表现。</dd></div>
+<div><dt>实现过程</dt><dd>独立完成 GI 光照烘焙、PBR 材质配置与 Post-Processing 调优，使用 ShaderGraph 制作并调整场景和特效材质。</dd></div>
+<div><dt>测试环境</dt><dd>Unity URP 虚拟仿真项目。具体场景、设备与项目参数未公开。</dd></div>
+<div><dt>优化前后数据</dt><dd>本次工作以场景表现为目标，没有可公开的性能对比数据。</dd></div>
+<div><dt>结论与限制</dt><dd>完成光照、材质和后期调优。页面上的材质球为示意图，实际项目画面与代码未公开。</dd></div></dl></div>
+  </section>
+<section id="shader">
+    <header><h2>Shader</h2><p>ShaderGraph / HLSL / 水体 / Fresnel</p></header>
+    <div><p class="pending">持续建设</p></div>
+  </section>
+  </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <small>黄涛｜Unity 客户端开发工程师</small>
+      <nav aria-label="页尾导航"><a href="./index.html#about">联系我</a><a class="github" href="https://github.com/Cllent7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </footer>
+</body>
+</html>

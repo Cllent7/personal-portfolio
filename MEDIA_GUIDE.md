@@ -1,122 +1,21 @@
-# 媒体替换与部署说明
+# 媒体维护
 
-## 1. 素材目录
+## 项目图片
 
-当前项目使用这两个目录：
+- 线上发布使用 `assets/images/optimized/` 中由页面引用的图片，优先采用 WebP。文件名只用小写英文字母、数字和连字符。
+- 在 `portfolio.json` 编辑 `image`（封面）、`art`（代表作实机图）、`gallery`（图库）与 `captions`（按图片顺序填写的说明）。首页主卡片的 `art` 从对应图库选取。下方图库按需加载，保留原图直链。
+- 棱镜和西山居只展示简历中可公开的工作内容。材质球是自制示意图。未经明确许可，不加入公司内部截图、代码、调试帧、后台数据或账号信息。两处运营看板保留需登录的入口。
+- 旧站的项目源码入口在匿名访问时返回 404。公开构建合集、Steam、网页试玩与其他可用链接保留。新增链接时先用未登录的浏览器验证访客权限。
 
-```text
-assets/images/
-assets/videos/
-```
+## 实机演示
 
-- `assets/images/`：项目封面和演示截图，随 Git 提交到 GitHub。
-- `assets/videos/`：本地预览视频，**不会提交到 GitHub**（已在 `.gitignore` 中排除）。
+`video` 使用原有 OSS HTTPS 地址。页面首次打开只加载图像，点击播放时才请求视频。请保留原始视频地址，不将大型视频提交到 Git。
 
-## 2. 视频策略
+| 案例 | 现有视频编码 | 播放策略 |
+| --- | --- | --- |
+| 万象回廊：元素、VR 心理疗愈 | H.264 | 页面内播放，另提供独立打开入口 |
+| 物理幻境之旅、预制力逃、废弃工厂的正义突袭 | HEVC | `codec` 填 `HEVC`，无解码能力时显示截图入口和原片链接 |
 
-GitHub Pages 不适合托管大 mp4 文件（单文件限制 100MB，加载缓慢）。本项目采用双地址策略：
+新视频优先使用 H.264 视频与 AAC 音频的 MP4，启用快速起播和 HTTP 字节范围请求。替换 HEVC 时先上传兼容版本、验证画面和声音，再更新数据中的地址与编码。原片应留存。
 
-| 字段 | 用途 | 示例 |
-|------|------|------|
-| `video` | 线上公网视频地址（OSS / CDN / R2） | `https://xxx.oss-cn-beijing.aliyuncs.com/Video/demo.mp4` |
-| `videoFallback` | 本地预览地址（不提交到 Git） | `./assets/videos/demo.mp4` |
-
-页面优先使用 `video`；如果 `video` 为空或加载失败，会尝试 `videoFallback`。
-
-在 `script.js` 中配置：
-
-```js
-{
-  id: "element-knight",
-  title: "万象回廊：元素",
-  image: "./assets/images/optimized/element-knight-cover-latest.webp",
-  gallery: [
-    "./assets/images/optimized/element-knight-gallery-01.webp",
-    "./assets/images/optimized/element-knight-gallery-02.webp"
-  ],
-  video: "https://cllent-personal-portfolic.oss-cn-beijing.aliyuncs.com/Video/element-knight.mp4",
-  videoFallback: "./assets/videos/element-knight.mp4",
-}
-```
-
-## 3. 当前媒体映射
-
-### 万象回廊：元素
-
-- 封面：`assets/images/optimized/element-knight-cover-latest.webp`
-- 演示图：`assets/images/optimized/element-knight-gallery-*.webp`（12 张）
-- 线上视频：阿里云 OSS 外链
-- 本地预览视频：`assets/videos/element-knight.mp4`（不提交）
-
-### VR 心理疗愈
-
-- 封面：`assets/images/optimized/vr-room-cover.webp`
-- 演示图：`assets/images/optimized/vr-room-gallery-*.webp`（13 张）
-- 线上视频：阿里云 OSS 外链
-- 本地预览视频：`assets/videos/vr-room.mp4`（不提交）
-
-### 物理幻境之旅
-
-- 封面：`assets/images/optimized/physics-illusion-cover-latest.webp`
-- 演示图：`assets/images/optimized/physics-illusion-gallery-*.webp`（3 张）
-- 线上视频：阿里云 OSS 外链
-- 本地预览视频：`assets/videos/physics-illusion.mp4`（不提交）
-
-### 预制力逃
-
-- 封面：`assets/images/optimized/wisdom-strength-cover.webp`
-- 演示图：`assets/images/optimized/wisdom-strength-gallery-*.webp`（9 张）
-- 线上视频：阿里云 OSS 外链
-- 本地预览视频：`assets/videos/wisdom-strength.mp4`（不提交）
-
-### 废弃工厂的正义突袭
-
-- 封面：`assets/images/optimized/justice-raid-cover-latest.webp`
-- 演示图：`assets/images/optimized/justice-raid-gallery-*.webp`（14 张）
-- 线上视频：阿里云 OSS 外链
-- 本地预览视频：`assets/videos/justice-raid.mp4`（不提交）
-
-## 4. 以后怎么继续加图和视频
-
-图片直接放进 `assets/images/`，视频放进 `assets/videos/`（仅本地预览），然后修改 `script.js` 中对应项目的字段：
-
-```js
-image: "./assets/images/你的封面.webp",
-gallery: [
-  "./assets/images/演示图1.webp",
-  "./assets/images/演示图2.webp"
-],
-video: "https://你的CDN地址/demo.mp4",
-videoFallback: "./assets/videos/演示视频.mp4",
-```
-
-说明：
-
-- `video` 放正式部署后的公网 CDN/OSS 地址
-- `videoFallback` 保留本地预览时的视频路径
-- `assets/videos/` 中的文件不会被提交到 GitHub
-
-## 5. 推到 GitHub 并发布
-
-修改完成后：
-
-```bash
-git add .
-git commit -m "Update portfolio media"
-git push
-```
-
-GitHub Pages 会在推送后自动重新发布，无需额外操作。
-
-## 6. 视频容错
-
-如果线上视频加载失败（如 OSS 链接失效、网络问题），页面会自动显示友好提示：
-
-- 提示文字："视频暂时无法加载，可以尝试刷新页面或打开项目仓库查看演示说明。"
-- 如果配置了外链，会显示"打开视频外链"按钮，在新标签页打开原始视频地址。
-
-## 7. 注意事项
-
-- 本地预览视频体积很大，不要尝试 `git add assets/videos/`——`.gitignore` 已自动排除。
-- 如需更换视频外链地址，只改 `script.js` 中的 `video` 字段即可。
-- 图片可以正常提交到 GitHub，建议使用 webp 格式控制体积。
+运行 `node build.mjs` 后检查 `release-files.txt`。在桌面和手机视口确认封面、图注、图库放大及关闭、播放、网络异常提示。媒体返回 206 仅代表分段请求可用，仍需确认实际画面解码。
