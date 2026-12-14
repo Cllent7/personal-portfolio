@@ -1829,3 +1829,22 @@ img {
 .lab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .lab-card small{color:var(--amber);font-weight:900;letter-spacing:.08em;text-transform:uppercase}
 @media(max-width:760px){.hire-cards,.lab-grid{grid-template-columns:1fr}.hero-nav{gap:7px}.hero-nav .ghost-link{font-size:12px;padding:8px 10px}.hire-hero{padding:24px}.resume-sheet{padding:20px}}
+
+
+@media print {
+  @page { size: A4; margin: 9mm 11mm; }
+  html,body { background:#fff !important; color:#18232d !important; }
+  body::before,body::after,.sand-canvas,.scene-noise,.light-field,.transition-flare,
+  .back-button,.quick-links,.print-resume,.hire-actions,.hero-nav { display:none !important; }
+  .app-shell,.resume-sheet { width:100% !important; max-width:none !important; margin:0 !important; padding:0 !important; border:0 !important; box-shadow:none !important; background:#fff !important; }
+  .resume-sheet h1 { font-size:20pt !important; margin:0 0 2mm !important; }
+  .resume-sheet section { margin-top:3mm !important; break-inside:avoid; }
+  .resume-sheet h2 { font-size:11pt !important; margin:0 0 1mm !important; padding-bottom:1mm !important; color:#18334b !important; }
+  .resume-entry { margin:2mm 0 !important; break-inside:avoid; }
+  .resume-entry h3 { font-size:9pt !important; margin:0 0 1mm !important; }
+  .resume-entry p,.resume-entry li,.resume-sheet p,.resume-sheet .muted { font-size:7.7pt !important; line-height:1.25 !important; color:#263746 !important; }
+  .resume-entry ul { margin:1mm 0 !important; padding-left:4mm !important; }
+  .resume-entry li { margin:0 !important; }
+  .resume-sheet a { color:#18334b !important; text-decoration:none !important; }
+  .resume-sheet .kicker { font-size:7pt !important; margin:0 !important; }
+}
